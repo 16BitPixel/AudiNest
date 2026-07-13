@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audinest | Complete Audiological Care Centre & Speech Service</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            deep: '#0E4F5D',   /* Primary logo color */
+                            accent: '#1E98A0', /* Accent sound wave color */
+                            light: '#F8FAFA',  /* Soft custom background */
+                            dark: '#111827'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-overlay {
+            background: linear-gradient(135deg, rgba(14, 79, 93, 0.95) 0%, rgba(30, 152, 160, 0.85) 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- Sticky wrapper: keeps Top Info Bar + Header pinned together as one unit,
+         so their combined height never has to be guessed with magic pixel offsets -->
+    <div class="sticky top-0 z-50 shadow-md">
+
+    <!-- Top Info Bar -->
+<div class="bg-brand-deep text-white text-xs sm:text-sm py-2 px-4">
+        <div class="container mx-auto grid grid-cols-1 lg:grid-cols-3 items-center gap-2 lg:gap-4 text-center lg:text-left">
+            
+            <div class="flex flex-col items-center lg:items-start space-y-0.5 order-2 lg:order-1">
+                <span class="flex items-center font-medium">
+                    <i class="fa-solid fa-user-doctor text-brand-accent mr-1.5"></i> Certified Audiologists
+                </span>
+                <span class="text-[11px] sm:text-xs text-gray-300 flex items-center">
+                    <i class="fa-solid fa-clock text-brand-accent mr-1.5 opacity-80"></i> Mon - Sat: 10:00 AM - 7:00 PM
+                </span>
+            </div>
+
+            <div class="text-center order-1 lg:order-2">
+<span class="font-bold text-white text-xs sm:text-base lg:text-lg block lg:inline tracking-wide">
+    Welcome to Audinest – Complete Audiological, Speech & Language Care Centre
+</span>
+            </div>
+
+            <div class="hidden lg:block order-3"></div>
+            
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+<header class="bg-white border-b border-gray-100">
+        <div class="container mx-auto px-4 py-3 sm:py-4 flex justify-between items-center">
+            <!-- Brand Logo Frame Placeholder -->
+<div class="flex items-center space-x-2 sm:space-x-3 min-w-0">
+    <!-- Replace the blue div/icon with this image div -->
+    <div class="h-9 w-9 sm:h-10 sm:w-10 shrink-0 rounded-full overflow-hidden flex items-center justify-center">
+        <img src="Images/audinest_icon_transparent.png" alt="Audinest Logo" class="w-full h-full object-cover">
+    </div>
+                <div class="min-w-0">
+                    <span class="text-xl sm:text-2xl lg:text-[30px] font-bold text-brand-deep tracking-tight block truncate">Audinest</span>
+                    <span class="text-[9px] sm:text-[10px] text-gray-500 uppercase tracking-wider block -mt-1 truncate">Hearing, Speech & Balance Clinic</span>
+                </div>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="menu-btn" class="md:hidden text-brand-deep focus:outline-none shrink-0 ml-3">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex space-x-6 lg:space-x-8 font-medium text-gray-600 shrink-0">
+                <a href="#about" class="hover:text-brand-deep transition">About Us</a>
+                <a href="#why-choose-us" class="hover:text-brand-deep transition">Why Choose Us</a>
+                <a href="#services" class="hover:text-brand-deep transition">Our Services</a>
+                <a href="#contact" class="hover:text-brand-deep transition">Contact Us</a>
+            </nav>
+            
+            <a href="#contact" class="hidden md:inline-block bg-brand-accent text-white px-4 lg:px-5 py-2.5 rounded-lg font-medium hover:bg-brand-deep transition shadow-sm shrink-0 ml-4">
+                Book Appointment
+            </a>
+        </div>
+
+        <!-- Mobile Dropdown Nav Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 py-4 space-y-3 shadow-inner max-h-[calc(100vh-100px)] overflow-y-auto">
+            <a href="#about" class="block text-gray-600 hover:text-brand-deep font-medium py-1">About Us</a>
+            <a href="#why-choose-us" class="block text-gray-600 hover:text-brand-deep font-medium py-1">Why Choose Us</a>
+            <a href="#services" class="block text-gray-600 hover:text-brand-deep font-medium py-1">Our Services</a>
+            <a href="#contact" class="block text-gray-600 hover:text-brand-deep font-medium py-1">Contact Us</a>
+            <a href="https://wa.me/919535027126" target="_blank" class="block bg-brand-accent text-white text-center py-2.5 rounded-lg font-medium">
+                <i class="fa-brands fa-whatsapp mr-2"></i> WhatsApp Booking
+            </a>
+        </div>
+    </header>
+
+    </div><!-- /sticky wrapper -->
+
+    <!-- Hero Showcase Section -->
+    <section class="relative bg-brand-deep text-white overflow-hidden py-14 sm:py-20 lg:py-32">
+        <div class="absolute inset-0 gradient-overlay opacity-90 z-0"></div>
+        <div class="container mx-auto px-4 relative z-10 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <span class="bg-white/20 text-brand-light px-3 py-1 rounded-full text-xs font-semibold tracking-wider uppercase">
+                    Welcome to Audinest
+                </span>
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+                    Hear Better. <br><span class="text-brand-accent">Communicate Better.</span> <br>Live Better.
+                </h1>
+                <p class="text-lg text-gray-200 max-w-xl">
+                    Comprehensive hearing, speech, and language healthcare solutions for individuals of all ages. Reconnect with sounds, develop effective communication skills, and improve your overall quality of life.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <a href="#contact" class="bg-brand-accent hover:bg-white hover:text-brand-deep text-center text-white px-8 py-3.5 rounded-xl font-bold transition shadow-lg flex items-center justify-center gap-2">
+                        <i class="fa-regular fa-calendar-check"></i> Book Free Demo
+                    </a>
+                    <a href="https://wa.me/919535027126?text=I%20want%20to%20ask%20about%20hearing%20aid%20pricing" target="_blank" class="bg-transparent border-2 border-white/60 hover:border-white text-center text-white px-8 py-3.5 rounded-xl font-bold transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-green-400 text-lg"></i> Ask About Pricing
+                    </a>
+                </div>
+                <!-- Mini Stats badges -->
+                <div class="grid grid-cols-2 gap-4 pt-6 border-t border-white/10 max-w-md">
+                    <div>
+                        <p class="text-3xl font-bold text-brand-accent">12+ Years</p>
+                        <p class="text-sm text-gray-300">Clinical Experience</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-bold text-brand-accent">20,000+</p>
+                        <p class="text-sm text-gray-300">Hearing Aids Fitted</p>
+                    </div>
+                </div>
+            </div>
+            
+<!-- Hero Image Section -->
+<div class="relative flex justify-center min-w-0">
+    <div class="w-full max-w-md min-w-0 bg-white p-3 rounded-2xl shadow-2xl rotate-2 hover:rotate-0 transition duration-300">
+        <div class="rounded-xl overflow-hidden aspect-[4/3] relative">
+            <!-- Replace the placeholder icon/div with your image tag -->
+            <img src="Images/otoscopic.jpeg" alt="Description of your image" class="w-full h-full object-cover">
+            
+            <div class="absolute inset-0 flex flex-col justify-end p-6 bg-gradient-to-t from-black/50 to-transparent text-white">
+                <span class="text-xs uppercase tracking-widest text-brand-accent font-semibold">Diagnostic Suite</span>
+                <h3 class="text-lg font-bold">Clinical Care</h3>
+            </div>
+        </div>
+    </div>
+</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section & Founders -->
+    <section id="about" class="py-14 sm:py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <h2 class="text-3xl font-bold text-brand-deep mb-4">About Our Care Centre</h2>
+                <div class="w-16 h-1.5 bg-brand-accent mx-auto mb-6 rounded"></div>
+                <p class="text-gray-600 text-lg leading-relaxed">
+                    Audinest is dedicated to providing comprehensive hearing, speech, and language assessment, diagnosis, intervention, rehabilitation, and lifelong support under one roof.
+                </p>
+            </div>
+
+            <!-- Founders Container -->
+            <div class="bg-brand-light border border-gray-100 rounded-3xl p-8 lg:p-12 max-w-4xl mx-auto shadow-sm">
+                <div class="grid md:grid-cols-3 gap-8 items-center">
+                    <div class="text-center md:text-left space-y-3">
+                        <div class="w-24 h-24 bg-brand-deep text-white rounded-full mx-auto md:mx-0 flex items-center justify-center text-3xl shadow-md">
+                            <i class="fa-solid fa-user-md"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-brand-deep">Lavya A.R &</h4>
+                            <p class="text-xl font-bold text-brand-deep">Chaithra Nayak</p>
+                        </div>
+                    </div>
+                    <div class="md:col-span-2 space-y-4">
+                        <h3 class="text-2xl font-bold text-brand-deep">Meet Our Founders</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Experienced Audiologists and Speech-Language Pathologists with <strong>12+ years of expertise</strong> in hearing care, hearing rehabilitation, speech and language assessment, therapy, counselling, and communication development.
+                        </p>
+                        <p class="text-gray-600 text-sm">
+                            Their commitment to clinical excellence and patient-centred care has helped thousands of individuals achieve better hearing, communication, and quality of life. Together, they bring extensive experience and a shared vision of delivering comprehensive services to individuals of all ages.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Grid -->
+<!-- Why Choose Audinest? Section -->
+<section id="why-choose-us" class="py-14 sm:py-20 bg-brand-light">
+    <div class="container mx-auto px-4">
+<div class="mb-12 text-center flex flex-col items-center">
+    <h2 class="text-3xl font-bold text-brand-deep mb-4">Why Choose Audinest?</h2>
+    <div class="w-16 h-1.5 bg-brand-accent rounded mb-4"></div>
+    <p class="text-gray-600 mt-2 max-w-xl">Trusted clinical expertise backed by proven long-term healthcare outcomes.</p>
+</div>
+
+        <!-- Flexbox container for equal height -->
+        <div class="flex flex-col lg:flex-row gap-8 items-stretch">
+            
+            <!-- Left: Tiles Grid -->
+            <div class="lg:w-2/3 grid sm:grid-cols-2 gap-6 h-fit">
+                <!-- Point 1 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="text-brand-accent text-2xl mb-4"><i class="fa-solid fa-ribbon"></i></div>
+                    <h3 class="font-bold text-brand-deep text-lg mb-2">12+ Years Experience</h3>
+                    <p class="text-sm text-gray-600">Professional expertise in comprehensive Audiology & Speech-Language Pathology.</p>
+                </div>
+                <!-- Point 2 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="text-brand-accent text-2xl mb-4"><i class="fa-solid fa-circle-check"></i></div>
+                    <h3 class="font-bold text-brand-deep text-lg mb-2">20,000+ Fitted</h3>
+                    <p class="text-sm text-gray-600">Successfully fitted hearing aids delivering happiness to thousands of customers.</p>
+                </div>
+                <!-- Point 3 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="text-brand-accent text-2xl mb-4"><i class="fa-solid fa-house-user"></i></div>
+                    <h3 class="font-bold text-brand-deep text-lg mb-2">Care Under One Roof</h3>
+                    <p class="text-sm text-gray-600">Complete multi-brand hearing aid centre along with full diagnostic testing rooms.</p>
+                </div>
+                <!-- Point 4 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="text-brand-accent text-2xl mb-4"><i class="fa-solid fa-sliders"></i></div>
+                    <h3 class="font-bold text-brand-deep text-lg mb-2">Personalized Plans</h3>
+                    <p class="text-sm text-gray-600">Customized, evidence-based assessment metrics and curated speech therapy plans.</p>
+                </div>
+                <!-- Point 5 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="text-brand-accent text-2xl mb-4"><i class="fa-solid fa-baby font-bold"></i></div>
+                    <h3 class="font-bold text-brand-deep text-lg mb-2">Early Intervention</h3>
+                    <p class="text-sm text-gray-600">Specialized screening for pediatric and adult structural communication disorders.</p>
+                </div>
+                <!-- Point 6 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="text-brand-accent text-2xl mb-4"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                    <h3 class="font-bold text-brand-deep text-lg mb-2">Patient-Centred Focus</h3>
+                    <p class="text-sm text-gray-600">Providing transparent medical family-focused counselling and lifelong followups.</p>
+                </div>
+            </div>
+
+            <!-- Right: Image Column -->
+            <div class="lg:w-1/3 min-w-0">
+                <img src="Images/Audinest.png" alt="Advanced Diagnostic Audiology at Audinest" class="w-full h-64 sm:h-80 lg:h-full object-cover rounded-3xl shadow-2xl">
+            </div>
+
+        </div>
+        
+    </div>
+</section>
+
+    <!-- Services Grid Tab Modules -->
+
+<section id="services" class="py-14 sm:py-20 bg-white">
+    <div class="container mx-auto px-4">
+        <div class="max-w-3xl mx-auto text-center mb-16">
+            <h2 class="text-3xl font-bold text-brand-deep mb-4">Our Specialized Services</h2>
+            <div class="w-16 h-1.5 bg-brand-accent mx-auto mb-6 rounded"></div>
+        </div>
+
+        <div class="relative max-w-4xl mx-auto overflow-hidden group px-8 sm:px-10">
+            <div id="carousel" class="flex transition-transform duration-500 ease-in-out">
+                
+                <div class="min-w-full px-4">
+                    <div class="bg-brand-light p-6 rounded-3xl border border-gray-100 flex flex-col md:flex-row items-center gap-6">
+                        <img src="Images/tym.jpeg" alt="Tympanometry" class="w-full md:w-1/3 min-w-0 h-48 object-cover rounded-2xl">
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-brand-deep mb-4">Tympanometry</h3>
+                            <ul class="space-y-2">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Middle ear health assessment</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Pressure testing</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="min-w-full px-4">
+                    <div class="bg-brand-light p-6 rounded-3xl border border-gray-100 flex flex-col md:flex-row items-center gap-6">
+                        <img src="Images/pat.jpeg" alt="PTA" class="w-full md:w-1/3 min-w-0 h-48 object-cover rounded-2xl">
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-brand-deep mb-4">Pure Tone Audiometry</h3>
+                            <ul class="space-y-2">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Air and bone conduction tests</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Precise hearing threshold mapping</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Tinnitus Assessment & Management</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="min-w-full px-4">
+                    <div class="bg-brand-light p-6 rounded-3xl border border-gray-100 flex flex-col md:flex-row items-center gap-6">
+                        <img src="Images/oae.jpeg" alt="OAE" class="w-full md:w-1/3 min-w-0 h-48 object-cover rounded-2xl">
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-brand-deep mb-4">OAE Testing</h3>
+                            <ul class="space-y-2">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Otoacoustic emissions screening</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Inner ear hair cell function</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="min-w-full px-4">
+                    <div class="bg-brand-light p-6 rounded-3xl border border-gray-100 flex flex-col md:flex-row items-center gap-6">
+                        <img src="Images/abr.jpeg" alt="ABR" class="w-full md:w-1/3 min-w-0 h-48 object-cover rounded-2xl">
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-brand-deep mb-4">ABR Diagnostic</h3>
+                            <ul class="space-y-2">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Auditory Brainstem Response</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Neural pathway assessment</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                               
+                <div class="min-w-full px-4">
+                    <div class="bg-brand-light p-6 rounded-3xl border border-gray-100 flex flex-col md:flex-row items-center gap-6">
+                        <img src="Images/HearingAids.jpeg" alt="ABR" class="w-full md:w-1/3 min-w-0 h-48 object-cover rounded-2xl">
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-brand-deep mb-4">Hearing Aids</h3>
+                            <ul class="space-y-2">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Hearing aid consultation and fitting</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-accent"></i> Hearing aid repair and maintenance</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <button onclick="moveCarousel(-1)" class="absolute left-1 sm:left-4 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white p-2 sm:p-3 rounded-full shadow-lg transition z-10">
+                <i class="fa-solid fa-chevron-left text-brand-deep text-sm sm:text-base"></i>
+            </button>
+            <button onclick="moveCarousel(1)" class="absolute right-1 sm:right-4 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white p-2 sm:p-3 rounded-full shadow-lg transition z-10">
+                <i class="fa-solid fa-chevron-right text-brand-deep text-sm sm:text-base"></i>
+            </button>
+        </div>
+    </div>
+</section>
+<!-- Speech & Language Services Section -->
+<section id="speech-services" class="py-14 sm:py-20 bg-white">
+    <div class="container mx-auto px-4">
+        <div class="mb-12 text-center flex flex-col items-center">
+            <h2 class="text-3xl font-bold text-brand-deep mb-4">Speech & Language Services</h2>
+            <div class="w-16 h-1.5 bg-brand-accent rounded mb-4"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Tile 1 -->
+            <div class="bg-brand-light p-6 rounded-2xl border border-gray-100 hover:shadow-lg transition">
+                <h3 class="font-bold text-brand-deep text-lg mb-2">Speech and Language Assessment</h3>
+            </div>
+            <!-- Tile 2 -->
+            <div class="bg-brand-light p-6 rounded-2xl border border-gray-100 hover:shadow-lg transition">
+                <h3 class="font-bold text-brand-deep text-lg mb-2">Articulation and Pronunciation Therapy</h3>
+            </div>
+            <!-- Tile 3 -->
+            <div class="bg-brand-light p-6 rounded-2xl border border-gray-100 hover:shadow-lg transition">
+                <h3 class="font-bold text-brand-deep text-lg mb-2">Fluency and Stuttering Management</h3>
+            </div>
+            <!-- Tile 4 -->
+            <div class="bg-brand-light p-6 rounded-2xl border border-gray-100 hover:shadow-lg transition">
+                <h3 class="font-bold text-brand-deep text-lg mb-2">Voice Therapy</h3>
+            </div>
+            <!-- Tile 5 -->
+            <div class="bg-brand-light p-6 rounded-2xl border border-gray-100 hover:shadow-lg transition">
+                <h3 class="font-bold text-brand-deep text-lg mb-2">Pediatric Speech & Language Therapy</h3>
+            </div>
+            <!-- Tile 6 -->
+            <div class="bg-brand-light p-6 rounded-2xl border border-gray-100 hover:shadow-lg transition">
+                <h3 class="font-bold text-brand-deep text-lg mb-2">Parent Counselling and Guidance</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    const carousel = document.getElementById('carousel');
+    const totalSlides = carousel.children.length;
+    let index = 0;
+
+    function moveCarousel(direction) {
+        index = (index + direction + totalSlides) % totalSlides;
+        carousel.style.transform = `translateX(-${index * 100}%)`;
+    }
+
+    // Auto-loop
+    setInterval(() => moveCarousel(1), 15000);
+</script>
+
+    <!-- Lifelong Journey Commitment Bar -->
+    <section class="bg-brand-deep text-white py-12 sm:py-16">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <h2 class="text-3xl font-bold text-center mb-4">Our Ongoing Commitment</h2>
+            <p class="text-center text-brand-light/80 max-w-2xl mx-auto mb-12">
+                We believe hearing, speech, and language care are lifelong journeys, expanding long past your first session or device alignment.
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-6 text-center">
+                <div class="p-4 border border-white/10 rounded-xl bg-white/5">
+                    <span class="block text-xl font-bold text-brand-accent mb-1">Lifetime</span> Service Support
+                </div>
+                <div class="p-4 border border-white/10 rounded-xl bg-white/5">
+                    <span class="block text-xl font-bold text-brand-accent mb-1">Regular</span> Follow-Up Care
+                </div>
+                <div class="p-4 border border-white/10 rounded-xl bg-white/5">
+                    <span class="block text-xl font-bold text-brand-accent mb-1">Precise</span> Device Adjustments
+                </div>
+                <div class="p-4 border border-white/10 rounded-xl bg-white/5">
+                    <span class="block text-xl font-bold text-brand-accent mb-1">Continuous</span> Therapy Support
+                </div>
+                <div class="p-4 border border-white/10 rounded-xl bg-white/5">
+                    <span class="block text-xl font-bold text-brand-accent mb-1">In-Depth</span> Family Education
+                </div>
+                <div class="p-4 border border-white/10 rounded-xl bg-white/5">
+                    <span class="block text-xl font-bold text-brand-accent mb-1">Personalized</span> Wellness Plans
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Contact, Form & Map Section -->
+    <section id="contact" class="py-14 sm:py-20 bg-brand-light">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <div class="grid md:grid-cols-2 gap-8 lg:gap-12">
+                
+                <!-- Appointment & Contact Form Column -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100">
+                    <div class="mb-6">
+                        <h3 class="text-2xl font-bold text-brand-deep">Book an Appointment</h3>
+                        <p class="text-sm text-gray-500 mt-1">Fill out the secure form or use immediate WhatsApp routing below.</p>
+<div class="flex items-center space-x-4 mt-2">
+        <span class="text-xs sm:text-sm text-gray-600 flex items-center"><i class="fa-solid fa-clock text-brand-accent mr-1.5"></i> Mon - Sat: 10:00 AM - 7:00 PM</span>
+    </div>
+            </div>
+
+            <form action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+    
+    <input type="hidden" name="access_key" value="6bd03520-1b11-4f75-a9ec-d9d9caac3d5d">
+    
+    <!-- Optional: Redirects back to your site or a thank you page -->
+    <input type="hidden" name="from_name" value="Audinest Website Booking">
+
+    <div>
+        <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Full Name</label>
+        <input type="text" name="name" required class="w-full border border-gray-200 px-4 py-3 rounded-xl focus:outline-none focus:border-brand-accent text-sm" placeholder="Your Name">
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+            <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Phone Number</label>
+<input 
+        type="tel" 
+        name="phone" 
+        required 
+        maxlength="10"
+        pattern="[0-9]{10}"
+        title="Please enter a valid 10-digit phone number without spaces or country codes"
+        oninput="this.value = this.value.replace(/[^0-9]/g, '');"
+        class="w-full border border-gray-200 px-4 py-3 rounded-xl focus:outline-none focus:border-brand-accent text-sm" 
+        placeholder="e.g., 9535027126">
+            </div>
+        <div>
+            <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Required Service</label>
+            <select name="service" class="w-full border border-gray-200 px-4 py-3 rounded-xl focus:outline-none focus:border-brand-accent text-sm bg-white">
+                <option>Audiology Consultation</option>
+                <option>Speech Therapy</option>
+                <option>Hearing Aid Trial & Pricing</option>
+            </select>
+        </div>
+    </div>
+    <div>
+        <label class="block text-xs font-semibold text-gray-600 uppercase mb-1">Additional Message</label>
+        <textarea name="message" rows="3" class="w-full border border-gray-200 px-4 py-3 rounded-xl focus:outline-none focus:border-brand-accent text-sm" placeholder="Let us know your requirements..."></textarea>
+    </div>
+    <button type="submit" class="w-full bg-brand-deep text-white font-bold py-3.5 rounded-xl hover:bg-brand-accent transition shadow-md">
+        Submit Secure Form
+    </button>
+</form>
+
+                    <div class="relative flex py-4 items-center">
+                        <div class="flex-grow border-t border-gray-200"></div>
+                        <span class="flex-shrink mx-4 text-gray-400 text-xs uppercase">or connect via</span>
+                        <div class="flex-grow border-t border-gray-200"></div>
+                    </div>
+
+                    <!-- Instant Floating Styled WhatsApp Booking Button -->
+                    <a href="https://wa.me/919535027126?text=Hello%20Audinest%20Clinic,%20I%20would%20like%20to%20book%20an%20appointment%20with%20a%20certified%20audiologist." target="_blank" 
+                       class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 rounded-xl text-center shadow-md transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-xl"></i> Chat on WhatsApp Now
+                    </a>
+                </div>
+
+                <!-- Live Map Embed Placeholder & Core Info Column -->
+                <div class="flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <h3 class="text-2xl font-bold text-brand-deep">Visit Our Clinic</h3>
+                        <p class="text-gray-600 text-sm">
+                            Our central clinic features modern acoustically-treated diagnostic evaluation suites for precise patient assessment and care counseling.
+                        </p>
+                        
+                        <!-- Vision & Mission Segment inside sidecard -->
+                        <div class="p-4 bg-white rounded-xl border border-gray-100 shadow-xs">
+                            <span class="font-bold text-brand-deep block text-sm"><i class="fa-solid fa-eye text-brand-accent mr-1"></i> Our Vision</span>
+                            <span class="text-xs text-gray-500">To be a trusted destination delivering exceptional lifelong audiological care that empowers people to hear and communicate confidently.</span>
+                        </div>
+                    </div>
+
+                    <!-- Responsive Map Container -->
+                    <div class="w-full flex-grow min-h-[250px] bg-gray-200 rounded-3xl overflow-hidden shadow-inner relative border border-gray-200">
+                        <!-- Standard embedded map configuration placeholder for user coordinates -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d971.916436658952!2d77.57967766961849!3d12.993217905975992!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae17d18e8de9c3%3A0x95befdc0d2432d90!2sAudinest!5e0!3m2!1sen!2sin!4v1782754742291!5m2!1sen!2sin" 
+                            class="absolute top-0 left-0 w-full h-full" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Area -->
+    <footer class="bg-gray-900 text-gray-400 py-10 sm:py-12 border-t border-gray-800">
+        <div class="container mx-auto px-4 text-center space-y-4">
+            <p class="text-sm font-semibold text-white">Audinest – Complete Audiological Care Centre and Speech & Language Service</p>
+            <p class="text-xs max-w-md mx-auto">Every voice deserves to be heard and every individual deserves the opportunity to communicate with confidence.</p>
+            <div class="text-xs pt-4 border-t border-gray-800">
+                &copy; 2026 Audinest Clinic. All Rights Reserved. Designed Responsively.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu Functionality -->
+    <script>
+        const btn = document.getElementById('menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Hide mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
